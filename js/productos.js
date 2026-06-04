@@ -1,0 +1,136 @@
+const productos = [
+  {
+    codigo: "RAM-001",
+    nombre: "Ramo de Rosas",
+    precio: 25,
+    imagen: "images/RAM/RAM-001.jpg",
+    descripcion: "Girasoles importados de colombia con el mejor aroma.",
+    imagenes: [
+      "images/productos/001/1.jpg",
+      "images/productos/001/2.jpg",
+      "images/productos/001/3.jpg",
+    ],
+  },
+
+  {
+    codigo: "RAM-002",
+    nombre: "Ramo Tulipanes",
+    precio: 30,
+    imagen: "images/RAM/RAM-002.jpg",
+    descripcion: "24 rosas rojas importadas.",
+    imagenes: [
+      "images/productos/002/1.jpg",
+      "images/productos/002/2.jpg",
+      "images/productos/002/3.jpg",
+    ],
+  },
+
+  {
+    codigo: "RAM-003",
+    nombre: "Ramo Primavera",
+    precio: 28,
+    imagen: "images/RAM/RAM-003.jpg",
+  },
+  {
+    codigo: "RAM-004",
+    nombre: "Ramo Amor",
+    precio: 35,
+    imagen: "images/RAM/RAM-004.jpg",
+  },
+  {
+    codigo: "RAM-005",
+    nombre: "Ramo Elegancia",
+    precio: 40,
+    imagen: "images/RAM/RAM-005.jpg",
+  },
+  {
+    codigo: "RAM-006",
+    nombre: "Ramo Blanco",
+    precio: 22,
+    imagen: "images/RAM/RAM-006.jpg",
+  },
+  {
+    codigo: "RAM-007",
+    nombre: "Ramo Rosado",
+    precio: 27,
+    imagen: "images/RAM/RAM-007.jpg",
+  },
+  {
+    codigo: "RAM-008",
+    nombre: "Ramo Girasoles",
+    precio: 32,
+    imagen: "images/RAM/RAM-008.jpg",
+  },
+  {
+    codigo: "RAM-009",
+    nombre: "Ramo Premium",
+    precio: 45,
+    imagen: "images/RAM/RAM-009.jpg",
+  },
+  {
+    codigo: "RAM-010",
+    nombre: "Ramo Aniversario",
+    precio: 38,
+    imagen: "images/RAM/RAM-010.jpg",
+  },
+  {
+    codigo: "RAM-011",
+    nombre: "Ramo Delicado",
+    precio: 24,
+    imagen: "images/RAM/RAM-011.jpg",
+  },
+  {
+    codigo: "RAM-012",
+    nombre: "Ramo Clásico",
+    precio: 26,
+    imagen: "images/RAM/RAM-012.jpg",
+  },
+  {
+    codigo: "RAM-013",
+    nombre: "Ramo Fiesta",
+    precio: 34,
+    imagen: "images/RAM/RAM-013.jpg",
+  },
+  {
+    codigo: "RAM-014",
+    nombre: "Ramo Feliz Día",
+    precio: 29,
+    imagen: "images/RAM/RAM-014.jpg",
+  },
+  {
+    codigo: "RAM-015",
+    nombre: "Ramo Especial",
+    precio: 36,
+    imagen: "images/RAM/RAM-015.jpg",
+  },
+  {
+    codigo: "RAM-016",
+    nombre: "Ramo Encanto",
+    precio: 31,
+    imagen: "images/RAM/RAM-016.jpg",
+  },
+  {
+    codigo: "RAM-017",
+    nombre: "Ramo Cariño",
+    precio: 23,
+    imagen: "images/RAM/RAM-017.jpg",
+  },
+  {
+    codigo: "RAM-018",
+    nombre: "Ramo Pasión",
+    precio: 42,
+    imagen: "images/RAM/RAM-018.jpg",
+  },
+  {
+    codigo: "RAM-019",
+    nombre: "Ramo Exclusivo",
+    precio: 48,
+    imagen: "images/RAM/RAM-019.jpg",
+  },
+  {
+    codigo: "RAM-020",
+    nombre: "Ramo Supremo",
+    precio: 55,
+    imagen: "images/RAM/RAM-020.jpg",
+  },
+];
